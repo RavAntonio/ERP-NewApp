@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+    <nav th:fragment="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Tox Company</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" th:href="@{/factures}">Factures</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" th:href="@{/fournisseurs}">Fournisseurs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" th:href="@{/employees}">Employes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" th:href="@{/salaryRegister}">Salary Register</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" th:href="@{/importPage}">Import</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" th:href="@{/total}">Statistiques</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" th:href="@{/salary_structure_ass}">Salaire</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" th:href="@{/modif}">Modif Salaire</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" th:href="@{/filtrer}">filtre Salaire</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</body>
+</html>
